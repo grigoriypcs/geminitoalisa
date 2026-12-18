@@ -147,7 +147,7 @@ export default {
       return reply(answer, updatedHistory);
 
     } catch (error) {
-      console.error("Request error:", error.name);
+      console.error("Gemini error:", JSON.stringify(data.error));
 
       return reply(
         "Не успел получить ответ. Попробуй задать вопрос ещё раз."
