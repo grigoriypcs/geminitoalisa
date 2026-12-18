@@ -91,7 +91,7 @@ export default {
               }]
             },
             contents,
-            tools: [{ google_search: {} }],
+            // tools: [{ google_search: {} }],
             generationConfig: {
               temperature: 0.4,
               maxOutputTokens: 350,
